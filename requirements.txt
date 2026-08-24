@@ -1,0 +1,5 @@
+pyexasol>=2.3.0
+duckdb>=1.0.0
+streamlit>=1.30.0
+pandas>=2.0.0
+pytest>=8.0.0
